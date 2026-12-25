@@ -2,7 +2,9 @@
 
 > Detect what your AI agent is missing. Install it. Get ready. In plain English.
 
-[![CI](https://github.com/kin0kaze23/agent-ready/actions/workflows/ci.yml/badge.svg)](https://github.com/kin0kaze23/agent-ready/actions/workflows/ci.yml)
+> **Status: archived** — kept as a reference snapshot; no longer actively maintained.
+
+![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
@@ -42,11 +44,7 @@ That's the entire product. The agent carries the weight; you make decisions.
 
 ## Installation
 
-```bash
-pip install agent-ready
-```
-
-Or from source:
+From source:
 
 ```bash
 git clone https://github.com/kin0kaze23/agent-ready.git
@@ -135,7 +133,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full system design and 
 
 ## Current Status
 
-**v0.4.0 — MCP server live, generic executor active.** 82 tests passing, CI green.
+**v0.4.0 — MCP server live, generic executor active.** 82 tests passing.
 
 | Feature | Status |
 |---------|--------|
